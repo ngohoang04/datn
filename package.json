@@ -1,0 +1,7 @@
+{
+ "name":"san-the-thao","version":"0.1.0","private":true,
+ "scripts":{"build":"node build.cjs","start":"npm run build && node backend/app.cjs","test":"node --test tests/*.test.cjs"},
+ "engines":{"node":">=22"},
+ "dependencies":{"express":"^5.1.0","mysql2":"^3.14.0","react":"^18.3.1","react-dom":"^18.3.1"},
+ "devDependencies":{"esbuild":"^0.25.0"}
+}
